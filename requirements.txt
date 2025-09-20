@@ -1,0 +1,8 @@
+streamlit
+snowflake-connector-python
+python-dotenv
+pandas
+plotly
+Pillow
+librosa
+pydub
